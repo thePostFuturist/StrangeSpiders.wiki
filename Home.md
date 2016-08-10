@@ -1,0 +1,1 @@
+This is a very basic setup of a game to teach Strange IoC. 
